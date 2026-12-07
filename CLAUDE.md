@@ -14,5 +14,3 @@ description of the game ([SPEC.md](SPEC.md)), not code.
   and edge cases, and add a worked example where a rule is easy to misread.
   When a rule changes, update its examples and anything that depends on it.
 - Update the status table at the top of SPEC.md when a section changes.
-- The old prototype (Svelte app) is at the tag `prototype`, for reference
-  only: `git show prototype:<path>`.
