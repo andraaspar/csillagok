@@ -31,14 +31,6 @@ Galaxy conquest game.
 - Turns: most pressure first
 - Moves on own turn
 
-## Orders
-
-- Per star, standing
-- Fixed amounts to neighbours
-- Rest to one neighbour, or held
-- Short: filled a point at a time
-- Cleared on capture
-
 ## Flow
 
 - Carries through own stars
