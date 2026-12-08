@@ -42,6 +42,7 @@ Galaxy conquest game.
 ## Flow
 
 - Carries through own stars
+- Loses 10% per lane, compounding
 - Stops when held
 - Stops at foreign star: attack
 - Stops on looping back
@@ -50,6 +51,7 @@ Galaxy conquest game.
 
 - At round end
 - Owner defends with held pressure
+- Star holding none: defends with all it generated and channelled
 - Strictly strongest side wins
 - Winner keeps lead over runner-up
 - Attackers don't combine
