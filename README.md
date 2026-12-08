@@ -43,6 +43,7 @@ Galaxy conquest game.
 
 - Carries through own stars
 - Loses 10% per lane, compounding
+- Fractions kept
 - Stops when held
 - Stops at foreign star: attack
 - Stops on looping back
@@ -51,7 +52,7 @@ Galaxy conquest game.
 
 - At round end
 - Owner defends with held pressure
-- Star holding none: defends with all it generated and channelled
+- Star holding none: defends with all it generated and channelled this round, as arrived
 - Strictly strongest side wins
 - Winner keeps lead over runner-up
 - Attackers don't combine
