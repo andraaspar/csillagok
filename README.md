@@ -11,7 +11,7 @@ Galaxy conquest game.
 
 ## Stars
 
-- 10–400
+- Any count
 - Seeded random placement
 - Disc-shaped galaxy
 - Constant density
@@ -24,8 +24,8 @@ Galaxy conquest game.
 
 ## Empires
 
-- 2–10
-- One player, rest AI
+- Any count, up to one per star
+- Each human or AI, any mix
 - Homes farthest apart along lanes
 - Start with home only
 
