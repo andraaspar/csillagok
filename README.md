@@ -4,14 +4,12 @@ Galaxy conquest game.
 
 ## Platform
 
-- Browser
 - GitHub Pages
 - Offline playable
-- Persistent IndexedDB saves
+- IndexedDB saves
 
 ## Stars
 
-- Any count
 - Seeded random placement
 - Disc-shaped galaxy
 - Constant density
@@ -20,12 +18,10 @@ Galaxy conquest game.
 ## Hyperlanes
 
 - Minimum spanning tree
-- Straight-line distance
 
 ## Empires
 
-- Any count, up to one per star
-- Each human or AI, any mix
+- Human or AI
 - Homes farthest apart along lanes
 - Start with home only
 
@@ -34,7 +30,6 @@ Galaxy conquest game.
 - Owned star: +1 per round
 - Turns: most pressure first
 - Moves on own turn
-- Later turns see earlier moves
 
 ## Orders
 
